@@ -6,7 +6,7 @@
     <title>Bernillo's Beachside Pizza | Classic Pizza in Fort Bragg, CA</title>
     <meta
       name="description"
-      content="Locally owned pizza parlor in downtown Fort Bragg since 1980. Local produce, vegetarian options, draft beer. Dine in or call (707) 964-9314 for takeout."
+      content="Locally owned pizza restaurant in downtown Fort Bragg since 1980. Local produce, vegetarian options, draft beer. Dine in or call (707) 964-9314 for takeout."
     />
     <meta name="geo.region" content="US-CA" />
     <meta name="geo.placename" content="Fort Bragg" />
@@ -20,7 +20,7 @@
     <meta property="og:title" content="Bernillo's Beachside Pizza" />
     <meta
       property="og:description"
-      content="Locally owned pizza parlor in downtown Fort Bragg since 1980. Local produce, vegetarian options, draft beer. Dine in or call (707) 964-9314 for takeout."
+      content="Locally owned pizza restaurant in downtown Fort Bragg since 1980. Local produce, vegetarian options, draft beer. Dine in or call (707) 964-9314 for takeout."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
@@ -3070,7 +3070,9 @@
               var slide = currentSlide();
               if (!slide || slide.parentNode !== strip) return;
               var shown =
-                strip.children[Math.round(strip.scrollLeft / strip.clientWidth)];
+                strip.children[
+                  Math.round(strip.scrollLeft / strip.clientWidth)
+                ];
               if (shown && shown !== slide) {
                 window.location.replace("#" + shown.id);
               }
